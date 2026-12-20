@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Faculty Advisors | TAMS Medical Society</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    body { background: var(--cream); }
+    .faculty-hero {
+      background: var(--maroon-dark);
+      padding: 42px 24px 36px;
+      text-align: center;
+    }
+    .faculty-hero h1 {
+      font-family: Georgia, serif;
+      font-size: clamp(2.2rem, 5vw, 3.8rem);
+      color: var(--cream);
+      margin: 0;
+    }
+    .faculty-content { padding: 48px 24px 64px; }
+    .faculty-card {
+      display: grid;
+      grid-template-columns: minmax(220px, 320px) 1fr;
+      gap: 36px;
+      align-items: center;
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 32px;
+      background: var(--maroon-dark);
+      border: 1px solid rgba(255,238,214,.2);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+    }
+    .faculty-card img {
+      display: block;
+      width: 100%;
+      aspect-ratio: 1;
+      object-fit: cover;
+      border-radius: var(--radius);
+    }
+    .faculty-card h2 {
+      color: var(--cream);
+      font-family: Georgia, serif;
+      font-size: 1.8rem;
+      margin-bottom: 16px;
+    }
+    .faculty-card p { color: var(--cream-dim); line-height: 1.7; margin-bottom: 10px; }
+    .faculty-links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
+    .faculty-links a {
+      display: inline-block;
+      padding: 10px 14px;
+      border: 1px solid rgba(255,238,214,.5);
+      border-radius: var(--radius);
+      color: var(--cream);
+      text-decoration: none;
+    }
+    .faculty-links a:hover { background: rgba(255,238,214,.12); }
+    @media (max-width: 640px) {
+      .faculty-card { grid-template-columns: 1fr; gap: 24px; padding: 22px; }
+      .faculty-card img { max-width: 360px; margin: 0 auto; }
+    }
+  </style>
+</head>
+<body>
+<div id="site-nav"></div>
+<header class="faculty-hero">
+  <h1>Faculty Advisors</h1>
+</header>
+<main class="faculty-content">
+  <article class="faculty-card">
+    <img src="assets/images/faculty-advisor-xin-cui.jpeg" alt="Dr. Xin Cui" />
+    <div>
+      <h2>Dr. Xin Cui</h2>
+      <p><strong>Associate Professor of Chemistry</strong></p>
+      <p>Department of Chemistry</p>
+      <div class="faculty-links">
+        <a href="https://cos.unt.edu/chemistry/people/xin-cui.html" target="_blank" rel="noopener">UNT Faculty Profile</a>
+        <a href="https://cuigroup.weebly.com/" target="_blank" rel="noopener">Cui Research Group</a>
+      </div>
+    </div>
+  </article>
+</main>
+<div class="hashtag-section"><div class="container"><h2>#TMSonTOP</h2><div class="social-row"><a href="https://instagram.com/tamsmedicalsociety" target="_blank" rel="noopener" class="social-icon-link"><img src="assets/images/40898a93cfff4578b1779073137eb1b4.png" alt="Instagram" /></a><a href="https://www.facebook.com/groups/medicalsocietytams" target="_blank" rel="noopener" class="social-icon-link"><img src="assets/images/aebe5b6fd55f471a936c72ff2c8289d7.png" alt="Facebook" /></a><a href="https://youtube.com/@tamsmedicalsociety" target="_blank" rel="noopener" class="social-icon-link"><img src="assets/images/a1fed5f687844a6e8f42e017f71dfcb4.png" alt="YouTube" /></a><a href="https://open.spotify.com/user/31pdsvxwivwrotxrcafrh4f5dyoe" target="_blank" rel="noopener" class="social-icon-link"><img src="assets/images/11062b_6be2954dd07643d2be1381d1ff5a40ba~mv2.png" alt="Spotify" /></a></div></div></div>
+<footer><div class="container"><img src="assets/images/9f980d_6f5b16238fb44d4796c9e157c1366650~mv2.png" alt="TMS Footer Logo" class="footer-logo" /><p>&copy; 2026 TAMS Medical Society</p></div></footer>
+<script src="nav.js"></script><script src="main.js"></script>
+</body>
+</html>
