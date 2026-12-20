@@ -1,6 +1,6 @@
 /* Injects the shared site header + navbar into any element with id="site-nav" */
 (function() {
-  const current = location.pathname.split('/').pop() || 'index.html';
+  const current = (location.pathname.split('/').filter(Boolean).pop() || 'index.html').toLowerCase();
 
   /* Detect if we're one level deep inside board/, committees/, or events/ */
   const parts = location.pathname.split('/').filter(Boolean);
@@ -25,7 +25,10 @@
   setIcon('icon');
   setIcon('apple-touch-icon');
 
-  function active(href) { return current === href ? ' class="active"' : ''; }
+  function active(href) {
+    const target = href.split('/').pop().toLowerCase();
+    return current === target ? ' class="active" aria-current="page"' : '';
+  }
 
   const html = `
   <header class="site-header">

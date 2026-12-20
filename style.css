@@ -98,13 +98,14 @@ a   { color: inherit; text-decoration: none; }
 .nav-item {
   position: relative;
   flex: 1 1 0;
+  min-width: 0;
   text-align: center;
 }
 .nav-item > a {
   display: block;
-  padding: 12px 10px;
+  padding: 12px clamp(4px, .7vw, 10px);
   font-family: var(--font-serif);
-  font-size: .88rem;
+  font-size: clamp(.72rem, .92vw, .88rem);
   color: var(--cream-dim);
   letter-spacing: .3px;
   transition: color var(--transition);
@@ -112,7 +113,7 @@ a   { color: inherit; text-decoration: none; }
 }
 .nav-item > a:hover { color: var(--cream); }
 .nav-item > a.active {
-  background: var(--cream);
+  background-color: var(--cream);
   color: var(--maroon-dark);
   font-weight: bold;
 }
@@ -1071,7 +1072,7 @@ footer p {
   .board-roles-grid { grid-template-columns: repeat(3,1fr); }
   .contact-wrap    { grid-template-columns: 1fr; }
   .info-cards      { grid-template-columns: 1fr; }
-  .nav-item > a { font-size: .8rem; }
+  .nav-item > a { padding-inline: 4px; font-size: .76rem; }
 }
 @media (max-width: 640px) {
   .events-grid  { grid-template-columns: 1fr; }
