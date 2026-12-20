@@ -75,6 +75,7 @@
         </div>
       </div>
       <div class="nav-item"><a href="${base}stethoscope.html"${active('stethoscope.html')}>Stethoscope Journal</a></div>
+      <div class="nav-item"><a href="${base}faculty-advisors.html"${active('faculty-advisors.html')}>Faculty Advisors</a></div>
       <div class="nav-item"><a href="${base}forms.html"${active('forms.html')}>Forms</a></div>
       <div class="nav-item">
         <a href="${base}info.html"${active('info.html')}>Info</a>
